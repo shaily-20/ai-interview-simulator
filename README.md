@@ -1,6 +1,6 @@
 # 🎯 AI Interview Simulator
 
-A full-stack web application that helps you prepare for interviews with AI-powered mock questions, real-time voice recording, and intelligent feedback analysis.
+A full-stack web application that helps you prepare for interviews with AI-powered mock questions and intelligent feedback analysis.
 
 ---
 
