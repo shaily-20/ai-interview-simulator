@@ -1,0 +1,136 @@
+# ============================================
+# Dependencies & Packages
+# ============================================
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ============================================
+# Build & Distribution
+# ============================================
+dist/
+build/
+.next/
+out/
+*.tgz
+
+# ============================================
+# Environment & Secrets
+# ============================================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# ============================================
+# IDE & Editor Configuration
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+.sublime-project
+.sublime-workspace
+
+# ============================================
+# OS Files
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ============================================
+# Logging & Temporary Files
+# ============================================
+*.log
+logs/
+*.log.gz
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# ============================================
+# Testing & Coverage
+# ============================================
+coverage/
+.nyc_output/
+jest-coverage/
+*.lcov
+.mocha
+test-results/
+
+# ============================================
+# Docker & Containerization
+# ============================================
+.docker/
+docker-compose.override.yml
+
+# ============================================
+# Testing Frameworks
+# ============================================
+.mocha_file
+
+# ============================================
+# Misc
+# ============================================
+.cache/
+.parcel-cache
+dist-ssr/
+*.egg-info/
+__pycache__/
+
+# ============================================
+# Generated Files
+# ============================================
+generated/
+tmp/
+temp/
+
+# ============================================
+# Database
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+data/
+mongo_data/
+
+# ============================================
+# API Keys & Sensitive Data
+# ============================================
+.secrets/
+secrets/
+private/
+
+# ============================================
+# OS & Editor Specific
+# ============================================
+.vscode-test/
+.vscode/extensions/
+*.vsix
+
+# ============================================
+# Platform Specific
+# ============================================
+# Windows
+[Dd]esktop.ini
+.lnk
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+
