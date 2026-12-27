@@ -118,6 +118,22 @@ docker compose up --build
 
 Access the app at `http://localhost:3000`
 
+## ☁️ Vercel Deployment
+
+The repository can be deployed as one Vercel project. The frontend is built from
+`frontend/`, and requests under `/api/` are handled by the Express backend.
+
+1. Import this repository into Vercel and leave **Root Directory** set to `.`.
+2. Add these environment variables in the Vercel project settings:
+   - `MONGODB_URI` — a MongoDB Atlas connection string
+   - `JWT_SECRET` — a long, random secret
+   - `OPENAI_API_KEY` — your OpenAI API key
+3. Deploy. `vercel.json` configures the build and routes; the frontend uses the
+   same-origin `/api` path, so no `VITE_API_URL` is needed.
+
+Keep these values in Vercel's environment-variable settings; do not add them to
+the frontend or commit them to the repository.
+
 ---
 
 ## 📁 Project Structure
